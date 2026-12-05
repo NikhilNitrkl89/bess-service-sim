@@ -1,0 +1,245 @@
+{
+  "n_base_saltelli": 512,
+  "calc_second_order": true,
+  "total_parameter_evaluations": 9216,
+  "mc_replications_per_eval": 5,
+  "total_15yr_simulations": 46080,
+  "y_mean_usd_per_kwh": 11.25,
+  "y_std_usd_per_kwh": 2.21,
+  "y_p10_usd_per_kwh": 8.53,
+  "y_p90_usd_per_kwh": 14.21,
+  "sobol_indices": [
+    {
+      "parameter": "Failure Rate Mult",
+      "bounds": [
+        0.5,
+        2.0
+      ],
+      "S1": 0.4778,
+      "S1_conf": 0.0733,
+      "ST": 0.532,
+      "ST_conf": 0.0716,
+      "interaction_ST_minus_S1": 0.0542
+    },
+    {
+      "parameter": "Discount Rate (WACC)",
+      "bounds": [
+        0.05,
+        0.1
+      ],
+      "S1": 0.2658,
+      "S1_conf": 0.0621,
+      "ST": 0.2697,
+      "ST_conf": 0.038,
+      "interaction_ST_minus_S1": 0.0039
+    },
+    {
+      "parameter": "Regional Wage Mult",
+      "bounds": [
+        0.85,
+        1.35
+      ],
+      "S1": 0.105,
+      "S1_conf": 0.0303,
+      "ST": 0.0974,
+      "ST_conf": 0.0119,
+      "interaction_ST_minus_S1": -0.0076
+    },
+    {
+      "parameter": "Parts Price Trend",
+      "bounds": [
+        -0.05,
+        0.01
+      ],
+      "S1": 0.0536,
+      "S1_conf": 0.0303,
+      "ST": 0.0572,
+      "ST_conf": 0.0086,
+      "interaction_ST_minus_S1": 0.0036
+    },
+    {
+      "parameter": "Labor Escalation",
+      "bounds": [
+        0.0,
+        0.045
+      ],
+      "S1": 0.0308,
+      "S1_conf": 0.0265,
+      "ST": 0.0394,
+      "ST_conf": 0.0055,
+      "interaction_ST_minus_S1": 0.0086
+    },
+    {
+      "parameter": "Remote ROC Share",
+      "bounds": [
+        0.2,
+        0.65
+      ],
+      "S1": 0.0248,
+      "S1_conf": 0.021,
+      "ST": 0.0343,
+      "ST_conf": 0.0051,
+      "interaction_ST_minus_S1": 0.0095
+    },
+    {
+      "parameter": "OEM Lead Time Mult",
+      "bounds": [
+        0.5,
+        2.5
+      ],
+      "S1": 0.0123,
+      "S1_conf": 0.0192,
+      "ST": 0.0209,
+      "ST_conf": 0.0045,
+      "interaction_ST_minus_S1": 0.0085
+    },
+    {
+      "parameter": "Site-Hub Distance",
+      "bounds": [
+        0.5,
+        2.0
+      ],
+      "S1": 0.0054,
+      "S1_conf": 0.0094,
+      "ST": 0.0047,
+      "ST_conf": 0.0008,
+      "interaction_ST_minus_S1": -0.0007
+    }
+  ],
+  "top_s2_interactions": [
+    {
+      "pair": "Failure Rate Mult x Labor Escalation",
+      "S2": 0.0347,
+      "S2_conf": 0.1052,
+      "significant_95": false
+    },
+    {
+      "pair": "Failure Rate Mult x Remote ROC Share",
+      "S2": 0.0317,
+      "S2_conf": 0.1041,
+      "significant_95": false
+    },
+    {
+      "pair": "Failure Rate Mult x OEM Lead Time Mult",
+      "S2": 0.0261,
+      "S2_conf": 0.1045,
+      "significant_95": false
+    },
+    {
+      "pair": "Failure Rate Mult x Parts Price Trend",
+      "S2": 0.026,
+      "S2_conf": 0.1072,
+      "significant_95": false
+    },
+    {
+      "pair": "Failure Rate Mult x Site-Hub Distance",
+      "S2": 0.0187,
+      "S2_conf": 0.1017,
+      "significant_95": false
+    },
+    {
+      "pair": "Failure Rate Mult x Discount Rate (WACC)",
+      "S2": 0.0174,
+      "S2_conf": 0.1177,
+      "significant_95": false
+    },
+    {
+      "pair": "Failure Rate Mult x Regional Wage Mult",
+      "S2": 0.0069,
+      "S2_conf": 0.1051,
+      "significant_95": false
+    },
+    {
+      "pair": "Remote ROC Share x OEM Lead Time Mult",
+      "S2": 0.0051,
+      "S2_conf": 0.0367,
+      "significant_95": false
+    },
+    {
+      "pair": "Labor Escalation x Regional Wage Mult",
+      "S2": 0.0031,
+      "S2_conf": 0.0402,
+      "significant_95": false
+    },
+    {
+      "pair": "Labor Escalation x OEM Lead Time Mult",
+      "S2": 0.0027,
+      "S2_conf": 0.0395,
+      "significant_95": false
+    }
+  ],
+  "identical_uncapped_oat": [
+    {
+      "parameter": "Failure Rate Mult",
+      "low_label": "0.5x",
+      "high_label": "2.0x",
+      "baseline_usd_per_kwh": 9.606,
+      "low_usd_per_kwh": 8.152,
+      "high_usd_per_kwh": 12.807,
+      "swing_usd_per_kwh": 4.655
+    },
+    {
+      "parameter": "Discount Rate (WACC)",
+      "low_label": "5.0%",
+      "high_label": "10.0%",
+      "baseline_usd_per_kwh": 9.606,
+      "low_usd_per_kwh": 11.079,
+      "high_usd_per_kwh": 7.88,
+      "swing_usd_per_kwh": 3.2
+    },
+    {
+      "parameter": "Regional Wage Mult",
+      "low_label": "0.85x",
+      "high_label": "1.35x",
+      "baseline_usd_per_kwh": 9.606,
+      "low_usd_per_kwh": 8.918,
+      "high_usd_per_kwh": 11.213,
+      "swing_usd_per_kwh": 2.295
+    },
+    {
+      "parameter": "Parts Price Trend",
+      "low_label": "-5.0%/yr",
+      "high_label": "+1.0%/yr",
+      "baseline_usd_per_kwh": 9.606,
+      "low_usd_per_kwh": 8.948,
+      "high_usd_per_kwh": 10.452,
+      "swing_usd_per_kwh": 1.504
+    },
+    {
+      "parameter": "Labor Escalation",
+      "low_label": "0.0%/yr",
+      "high_label": "4.5%/yr",
+      "baseline_usd_per_kwh": 9.606,
+      "low_usd_per_kwh": 9.202,
+      "high_usd_per_kwh": 10.576,
+      "swing_usd_per_kwh": 1.374
+    },
+    {
+      "parameter": "Remote ROC Share",
+      "low_label": "20%",
+      "high_label": "65%",
+      "baseline_usd_per_kwh": 9.606,
+      "low_usd_per_kwh": 10.087,
+      "high_usd_per_kwh": 9.171,
+      "swing_usd_per_kwh": 0.916
+    },
+    {
+      "parameter": "Site-Hub Distance",
+      "low_label": "0.5x",
+      "high_label": "2.0x",
+      "baseline_usd_per_kwh": 9.606,
+      "low_usd_per_kwh": 9.453,
+      "high_usd_per_kwh": 9.817,
+      "swing_usd_per_kwh": 0.364
+    },
+    {
+      "parameter": "OEM Lead Time Mult",
+      "low_label": "0.5x",
+      "high_label": "2.5x",
+      "baseline_usd_per_kwh": 9.606,
+      "low_usd_per_kwh": 9.544,
+      "high_usd_per_kwh": 9.814,
+      "swing_usd_per_kwh": 0.27
+    }
+  ]
+}

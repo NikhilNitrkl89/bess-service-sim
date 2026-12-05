@@ -1,0 +1,19 @@
+{
+  "region_id": "ERCOT_TX",
+  "region_name": "Texas (ERCOT)",
+  "provenance_notes": "All monetary values in 2025 USD. Exact May 2025 BLS OEWS Texas median hourly wages from archived oesm25st/state_M2025_dl.xlsx: Field Tech = 50/50 blend of SOC 49-9041 ($29.78) & 49-9021 ($27.77) = $28.78/hr; HV/Substation Tech = 50/50 blend of SOC 49-9051 ($37.95) & 49-2095 ($49.26) = $43.61/hr; ROC/Service Engineer = SOC 17-2071 ($62.24/hr). Payroll burden = 1.43x (BLS ECEC 2025 private industry avg). Travel = $0.70/mi (IRS Notice 2025-5), $110 lodging / $68 M&IE (GSA FY2025 CONUS). Road circuity = 1.22 (U.S. intercity factor ~1.2, Ballou et al., 2002; shorter local trips are more circuitous, e.g. Boscoe et al., 2012 report a 1.42 detour index for hospital trips).",
+  "field_tech_base_wage_usd_hr": 28.78,
+  "hv_tech_base_wage_usd_hr": 43.61,
+  "roc_engineer_base_wage_usd_hr": 62.24,
+  "payroll_burden_multiplier": 1.43,
+  "overtime_multiplier": 1.5,
+  "mileage_rate_usd_per_mile": 0.70,
+  "lodging_per_diem_usd_night": 110.0,
+  "meals_per_diem_usd_day": 68.0,
+  "overnight_distance_threshold_miles": 75.0,
+  "average_drive_speed_mph": 55.0,
+  "climate_thermal_stress_factor": 1.25,
+  "regular_hours_per_week": 40.0,
+  "max_hours_per_week": 60.0,
+  "max_hours_per_year": 2496.0
+}
