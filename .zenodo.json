@@ -1,0 +1,22 @@
+{
+  "title": "bess_service_sim: Stochastic discrete-event simulation of utility-scale BESS service organizations",
+  "upload_type": "software",
+  "description": "<p>Open-source Python discrete-event simulator for bottom-up modeling of utility-scale battery energy storage system (BESS) field service organizations over a 15-year horizon in constant 2025 USD. It models Weibull subsystem failures with remote triage, regional technician pools with shift and hour caps and FLSA overtime, preventive maintenance that is never dropped or booked ahead, parts-ready dispatch, two-echelon spare-parts inventory, capacity-weighted availability, and dual-mode availability liquidated damages. This release contains the source code, configuration files, input data (EIA Form 860M October 2026 inventory and BLS OEWS May 2025 state wages), experiment scripts, output files, and figures used in the accompanying paper, \"From Hardware Deflation to Field Service Economics: A Stochastic Discrete-Event Simulation Framework for Utility-Scale Battery Energy Storage Service Organizations\".</p>",
+  "creators": [
+    {
+      "name": "Kumar, Nikhil",
+      "affiliation": "Independent Energy Systems Researcher, United States"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "battery energy storage",
+    "operations and maintenance",
+    "discrete-event simulation",
+    "field service",
+    "spare parts",
+    "liquidated damages",
+    "Sobol sensitivity analysis"
+  ]
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "bess_service_sim: Stochastic discrete-event simulation of utility-scale BESS service organizations"
+authors:
+  - family-names: Kumar
+    given-names: Nikhil
+    affiliation: "Independent Energy Systems Researcher, United States"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/NikhilNitrkl89/bess-service-sim"
+keywords:
+  - battery energy storage
+  - operations and maintenance
+  - discrete-event simulation
+  - field service
+  - spare parts
+  - liquidated damages
