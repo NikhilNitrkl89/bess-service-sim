@@ -169,7 +169,7 @@
     "warehouse_fixed_cost_usd_yr": 60000.0,
     "software_scada_usd_per_mw_yr": 450.0,
     "include_pnnl_yr10_pcs_overhaul": false,
-    "pnnl_yr10_pcs_overhaul_usd_per_kw": 36.0,
+    "pnnl_yr10_pcs_overhaul_usd_per_kw": 42.77,
     "reference_turnkey_capex_usd_per_kwh": 200.0,
     "nrel_atb_fom_usd_per_kw_yr": 43.71,
     "pnnl_routine_fom_usd_per_kw_yr": 5.45

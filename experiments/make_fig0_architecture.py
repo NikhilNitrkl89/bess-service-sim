@@ -137,7 +137,7 @@ def main() -> None:
             "• Benchmarks: PNNL ($5.45/kW-yr) & NREL ATB ($43.71/kW-yr)",
             "• Monte Carlo (P10/P50/P90) + paired CRN 95% CIs",
             "• Sweeps: Staffing Cliff, Spares ROI, Regional Hub Count",
-            "• Converged 2nd-Order SALib Sobol (S1, ST, S2) & OAT Tornado",
+            "• 2nd-Order SALib Sobol (S1, ST, S2) & OAT Tornado",
         ],
         fc="#f7f2fa", ec="#7A3E9D", title_fc="#6B318E",
     )

@@ -159,7 +159,7 @@ def run_global_sobol_and_identical_oat(
     mc_reps_sobol: int = 5,
     mc_reps_oat: int = 30,
 ) -> Dict[str, Any]:
-    """Run converged 2nd-order Saltelli/Sobol + exact identical-bounds uncapped OAT Tornado."""
+    """Run 2nd-order Saltelli/Sobol + exact identical-bounds uncapped OAT Tornado."""
     base_scen = replace(scenario, contract=replace(scenario.contract, annual_ld_cap_pct_of_fee=0.0))
     salib_prob = {
         "num_vars": SOBOL_PROBLEM["num_vars"],
@@ -447,7 +447,7 @@ def make_fig3_staffing_and_spares_frontier(phase3: Dict[str, Any]) -> Path:
     ax1.annotate(
         f"Capped Opt: {best_cap['n_field_techs']} techs\n\\${best_cap['mean_npv_usd_per_kwh']:.2f}/kWh ({best_cap['field_utilization_pct']:.0f}% util)",
         xy=(best_cap["n_field_techs"], best_cap["mean_npv_usd_per_kwh"]),
-        xytext=(0.24, 0.30), textcoords="axes fraction",
+        xytext=(0.42, 0.30), textcoords="axes fraction",
         arrowprops=dict(arrowstyle="->", color=PALETTE["blue"], lw=1.0),
         fontsize=8.2, fontweight="bold", color=PALETTE["blue"],
         bbox=dict(boxstyle="round,pad=0.25", facecolor="#f0f6fc", edgecolor=PALETTE["blue"]),
@@ -455,7 +455,7 @@ def make_fig3_staffing_and_spares_frontier(phase3: Dict[str, Any]) -> Path:
     ax1.annotate(
         f"Uncapped Opt: {best_unc['n_field_techs']} techs\n\\${best_unc['mean_npv_usd_per_kwh']:.2f}/kWh ({best_unc['field_utilization_pct']:.0f}% util)",
         xy=(best_unc["n_field_techs"], best_unc["mean_npv_usd_per_kwh"]),
-        xytext=(0.52, 0.48), textcoords="axes fraction",
+        xytext=(0.26, 0.62), textcoords="axes fraction",
         arrowprops=dict(arrowstyle="->", color=PALETTE["vermilion"], lw=1.0),
         fontsize=8.2, fontweight="bold", color=PALETTE["vermilion"],
         bbox=dict(boxstyle="round,pad=0.25", facecolor="#fff5f0", edgecolor=PALETTE["vermilion"]),
@@ -641,7 +641,7 @@ def make_fig6_sobol_and_tornado(sobol_res: Dict[str, Any]) -> Path:
     ax1.set_yticklabels(names, fontsize=8.8)
     ax1.invert_yaxis()
     ax1.set_xlabel("Sobol Sensitivity Index (Fraction of Total Variance)")
-    ax1.set_title(f"(a) Converged 2nd-Order Sobol ({sobol_res['total_parameter_evaluations']:,} Evals)")
+    ax1.set_title(f"(a) 2nd-Order Sobol ({sobol_res['total_parameter_evaluations']:,} Evals)")
     ax1.set_xlim(0, max(st) + max(st_err) + 0.14)
     ax1.grid(axis="x", alpha=0.5)
     ax1.legend(loc="lower right", fontsize=8.4)
